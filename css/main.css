@@ -1,0 +1,622 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* navbar */
+.navbar{
+    position: fixed ;
+    background-color: white;
+    padding-block: 20px;
+    margin-bottom: 40px;
+    width: 90%;
+    border-radius: 40px;
+    border: black solid 2px;
+    z-index: 100;
+    transform: translateX(7%);
+}
+.navbar-container{
+    display: flex;
+    flex-wrap: wrap;
+    border: 2px  solid white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.nav-title h1{
+    font-family: "Exo", sans-serif;
+    font-weight: 800; 
+    font-size: 26px;
+    line-height: 32px;
+    padding-left: 40px;
+}
+.orange{color: #FF6900;}
+.nav-options{
+    font-family: "Exo", sans-serif;
+    font-weight: 600; 
+    font-size: 14px;
+    line-height: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.nav-btn{
+    font-family: "Exo", sans-serif;
+    font-weight: 700; 
+    font-size: 14px;
+    line-height: 20px;
+    display: flex;
+    align-items: center;
+}
+.yellow{
+    border-radius: 20px;
+    padding: 10px;
+    background-color: #FFD15B;
+    color: black;
+    margin-right: 20px;
+}
+
+
+
+/* first section */
+.sec-1{
+    padding-top: 80px;
+    background-color: #FFF085;
+    min-height: 100vh;
+    display: flex;
+    align-items: center; 
+    justify-content: space-between;
+    padding-inline: 5%; 
+}
+.black{
+    font-family: "Exo", sans-serif;
+    font-weight: 700; 
+    font-size: 12px;
+    line-height: 18px;
+    background-color: black;
+    color: white;
+    padding: 15px;
+    margin-block: 20px;
+    display: inline-block;
+    transform: rotate(-5deg);
+    box-shadow: 5px 5px black;
+}
+.sec-1 .left-sec-1 h2{
+    font-family: "Exo", sans-serif;
+    font-weight: 900; 
+    font-size: 63px;
+    line-height: 79px;
+}
+.red{color: red;}
+.blue{color: blue;}
+
+.l-box-sec-1{
+    font-family: "Exo", sans-serif;
+    font-weight: 500; 
+    font-size: 21px;
+    line-height: 28px;
+    border: 2px solid black;
+    background-color: white;
+    padding: 15px;
+    box-shadow: 5px 5px black;
+}
+.btn-l-sec-1{
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    
+}
+.black-btn,
+.white-btn{
+    padding: 15px 30px;
+    font-family: "Exo", sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    border: 3px solid black;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 5px 5px black;
+}
+.black-btn{
+    background-color: black;
+    color: white;
+}
+.white-btn{
+    background-color: white;
+    color: black;
+}
+.left-sec-1{
+    width: 45%;
+}
+.right-section-1{
+    width: 50%;
+    display: flex;
+    justify-content: flex-end;
+}
+.right-section-1 img{
+    width: 80%;
+    max-width: 100%;
+    height: auto;
+    transform: rotate(5deg);
+    box-shadow: 5px 5px black;
+}
+
+
+
+/* section two */
+.left-left img{
+    width: 15%;
+}
+.sec-2{
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    padding: 20px;
+}
+.content h4{
+    font-family: "Exo", sans-serif;
+    font-weight: 700; 
+    font-size: 21px;
+    line-height: 28px;
+}
+.content p{
+    font-family: "Exo", sans-serif;
+    font-weight: 400; 
+    font-size: 16px;
+    line-height: 26px;
+}
+.content{
+    flex: 1;
+}
+.data{
+    font-family: "Exo", sans-serif;
+    font-weight: 600; 
+    font-size: 12px;
+    line-height: 18px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+.icons{
+    width: 15px ;
+}
+.redo{
+    color: red;
+}
+.left-left img{
+    width: 150px;
+    display: block;
+}
+.container-2{
+    padding: 30px;
+    margin: 20px;
+    border: 2px solid black;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.tech{background-color: #FFDF20; border: 2px solid black;}
+.des{background-color: #7BF1A8; border: 2px solid black;}
+.cul{background-color: #FDA5D5; border: 2px solid black;}
+
+.content2-pro h3{
+    font-family: "Exo", sans-serif;
+    font-weight: 900; 
+    font-size: 42px;
+    line-height: 42px;
+}
+.content2-pro p{
+    font-family: "Exo", sans-serif;
+    font-weight: 400; 
+    font-size: 12px;
+    line-height: 18px;
+    width: 300px;
+    align-items: center;
+    gap: 10px;
+    padding: 15px ;
+}
+.content2-pro{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 0;
+}
+.z-1{
+    color: red;
+    font-family: "Exo", sans-serif;
+    font-weight: 900; 
+    font-size: 32px;
+    line-height: 35px;
+}
+.z-2{
+    color: blue;
+    font-family: "Exo", sans-serif;
+    font-weight: 900; 
+    font-size: 32px;
+    line-height: 35px;
+}
+.z-3{
+    color: rebeccapurple;
+    font-family: "Exo", sans-serif;
+    font-weight: 900; 
+    font-size: 32px;
+    line-height: 35px;
+}
+.bag,.categories{
+    border: 2px black solid;
+    padding: 25px;
+    box-shadow: 5px 5px black;
+    margin-block: 20px;
+}
+
+.second-container-2-heading h4{
+    font-family: "Exo", sans-serif;
+    font-weight: 900; 
+    font-size: 26px;
+    line-height: 32px;
+}
+.one{background-color: #FEF9C2;}
+.two{background-color: #DBFCE7;}
+.three{background-color: #FCE7F3;}
+.four{background-color: #DBEAFE;}
+.five{background-color: #F3E8FF;}
+.all{
+    padding-block: 10px;
+    padding-left: 10px;
+    padding-right: 50px;
+
+    font-family: "Exo", sans-serif;
+    font-weight: 700; 
+    font-size: 13px;
+    line-height: 32px;
+}
+.articles{
+    flex: 2.2;
+}
+.container2-pro{
+    flex: 1;
+}
+.container-2 {
+    padding: 25px;
+    margin-bottom: 25px;
+    border: 2px solid black;
+    box-shadow: 5px 5px black; 
+    display: flex;
+    gap: 25px;
+    align-items: flex-start;
+    background-color: white;
+}
+
+
+
+/* section three */
+.sec-3{
+    background-color: #FFD230;
+    border: 3px solid black;
+    padding-inline: 80px;
+    padding-bottom: 50px;
+    height: 100vh;
+}
+.sec-3-heading{
+    padding-block: 50px;
+}
+.sec-3-heading h4{
+    font-family: "Exo", sans-serif;
+    font-weight: 900; 
+    font-size: 42px;
+    line-height: 42px;
+    text-align: center;
+}
+.sec-3-heading p{
+    font-family: "Exo", sans-serif;
+    font-weight: 600; 
+    font-size: 18px;
+    line-height: 25px;
+    color: oklch(0.439 0 0);
+    text-align: center;
+}
+/* cards */
+.cust-content h5{
+    font-family: "Exo", sans-serif;
+    font-weight: 900; 
+    font-size: 26px;
+    line-height: 32px;
+    text-align: center;
+}
+.custumers .cust-card-1 h5:hover{color: red;}
+.custumers .cust-card-2 h5:hover{color: blue;}
+.custumers .cust-card-3 h5:hover{color: purple;}
+.cust-content h6{
+    font-family: "Exo", sans-serif;
+    font-weight: 700; 
+    font-size: 14px;
+    line-height: 21px;
+    color: oklch(0.439 0 0);
+    text-align: center;
+    padding-block: 15px;
+}
+.cust-content p{
+    font-family: "Exo", sans-serif;
+    font-weight: 400; 
+    font-size: 14px;
+    line-height: 23px;
+    text-align: center;
+}
+.custumers{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.cust-pic img{
+    width: 25%;
+    border: 2px black solid;
+}
+.cust-pic{
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+.cust-card-1{
+    border: 2px black solid;
+    background-color: #FEF9C2;
+    padding-block: 20px;
+    padding-inline: 40px;
+    flex: 1;
+    box-shadow: 5px 5px black;
+}
+.cust-card-2{
+    border: 2px black solid;
+    background-color: #DBFCE7;
+    padding-block: 20px;
+    padding-inline: 30px;
+    flex: 1;
+    box-shadow: 5px 5px black;
+}
+.cust-card-3{
+    border: 2px black solid;
+    background-color: #FCE7F3;
+    padding-block: 20px;
+    padding-inline: 30px;
+    flex: 1;
+    box-shadow: 5px 5px black;
+}
+.boxes{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    padding-bottom: 15px;
+    padding-top: 15px;
+}
+.booxx{
+    width: 40px;
+    height: 40px;
+    background-color: black;
+}
+
+
+
+/* section four */
+.sec-4-heading {
+    margin-top: 50px;
+}
+.sec-4-heading h4{
+    font-family: "Exo", sans-serif;
+    font-weight: 900; 
+    font-size: 42px;
+    line-height: 42px;
+    text-align: center;
+}
+.sec-4-heading p{
+    font-family: "Exo", sans-serif;
+    font-weight: 600; 
+    font-size: 18px;
+    line-height: 25px;
+    color: oklch(0.439 0 0);
+    text-align: center;
+    padding-top: 15px;
+}
+.sec-4-left-top h5{
+    font-family: "Exo", sans-serif;
+    font-weight: 900; 
+    font-size: 32px;
+    line-height: 35px;
+    padding: 30px 80px 20px 10px;
+}
+.sec-4-left-top p{
+    font-family: "Exo", sans-serif;
+    font-weight: 600; 
+    font-size: 18px;
+    line-height: 28px;
+    border: 2px solid black;
+    padding: 15px;
+    box-shadow: 5px 5px black;
+}
+.mini-pic img{
+    width: 25px;
+}
+.mini-pic{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+}
+.sec-4-left-down{
+    padding-top: 25px;
+}
+.sec-4-left-down button{
+    margin-top: 40px;
+
+}
+.une .mini-pic{
+    background-color: #FB2C36;
+}
+.duex .mini-pic{
+    background-color: #2B7FFF;
+}
+.trois .mini-pic{
+    background-color: #AD46FF;
+}
+.quettre .mini-pic{
+    background-color: #00C950;
+}
+.une,
+.duex,
+.trois,
+.quettre{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+.black-btn img{
+    width: 20px;
+}
+.black-btn{
+    background-color: black;
+    color: white;
+    padding: 15px 30px;
+    margin: 50px 30px ;
+
+    font-family: "Exo", sans-serif;
+    font-weight: 700; 
+    font-size: 21px;
+    line-height: 28px;
+}
+
+.sec-4-right{box-shadow: 5px 5px black;}
+.sec-4-right-heading{
+    font-family: "Exo", sans-serif;
+    font-weight: 900; 
+    font-size: 26px;
+    line-height: 32px;
+    padding: 20px;
+}
+.rebels p{
+    font-family: "Exo", sans-serif;
+    font-weight: 600; 
+    font-size: 16px;
+    line-height: 26px;
+}
+.rebels h5{
+    font-family: "Exo", sans-serif;
+    font-weight: 700; 
+    font-size: 16px;
+    line-height: 25px;
+}
+.rebels h6{
+    font-family: "Exo", sans-serif;
+    font-weight: 400; 
+    font-size: 12px;
+    line-height: 18px;
+    color: oklch(0.439 0 0);
+}
+.rebel-1{
+    background-color: #FEF2F2;
+    border: 2px black  solid;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+.rebel-2{
+    background-color: #EFF6FF;
+    border: 2px black  solid;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+.rebel-3{
+    background-color: #FAF5FF;
+    border: 2px black  solid;
+    padding: 15px;
+
+}
+.sec-4-right{
+    border: 3px black solid;
+    padding-inline: 30px;
+    padding-bottom: 30px;
+}
+.rebel-pic img{
+    width: 7%;
+    border: 2px solid black;
+}
+.sec-4-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 70px;
+}
+
+
+
+/* section five */
+
+.sec-5{
+    background-color: black;
+    color: white;
+}
+.container-5 {
+    display: flex;
+    justify-content: space-between; 
+    align-items: flex-start;
+    gap: 30px;   
+    padding: 40px 20px;
+}
+.first-sec-5, 
+.second-sec-5, 
+.third-sec-5 {
+    flex: 1; 
+}
+.logo-sec-5 img{
+    width: 50px;
+    background-color: white;
+}
+.logo-sec-5{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 15px;
+}
+.first-sec-5 h4{
+    font-family: "Exo", sans-serif;
+    font-weight: 900; 
+    font-size: 26px;
+    line-height: 32px;
+}
+.first-sec-5 p,
+.third-sec-5 p{
+    font-family: "Exo", sans-serif;
+    font-weight: 400; 
+    font-size: 16px;
+    line-height: 26px;
+}
+.second-sec-5 p{
+    font-family: "Exo", sans-serif;
+    font-weight: 600; 
+    font-size: 16px;
+    line-height: 25px;
+}
+.second-sec-5 a{
+    font-family: "Exo", sans-serif;
+    font-weight: 600; 
+    font-size: 16px;
+    line-height: 25px;
+    color: white;
+}
+.second-sec-5 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footer-links{
+    display: flex;
+    justify-content: end;
+    /* justify-content: space-between; */
+    color: white;
+
+}
